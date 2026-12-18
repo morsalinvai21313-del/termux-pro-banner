@@ -6,21 +6,21 @@ mkdir -p "$CONFIG_DIR"
 
 echo "⚡ Termux Pro Banner v2 — Setup"
 echo "──────────────────────────────"
-printf "Your name (তোমার নাম): "; read -r NAME
+printf "Your name: "; read -r NAME
 [ -z "$NAME" ] && NAME="KHAN"
 
-echo; echo "Banner style বেছে নাও:"
+echo; echo "Choose banner style:"
 echo " 1) block    2) outline  3) digital  4) hacker"
 echo " 5) royal    6) cyber    7) minimal  8) frame"
 printf "Choice [1-8]: "; read -r C
 case "$C" in 2) STYLE=outline;; 3) STYLE=digital;; 4) STYLE=hacker;; 5) STYLE=royal;; 6) STYLE=cyber;; 7) STYLE=minimal;; 8) STYLE=frame;; *) STYLE=block;; esac
 
-echo; echo "Color theme বেছে নাও:"
+echo; echo "Choose color theme:"
 echo " 1) neon   2) ocean   3) sunset   4) matrix"
 printf "Choice [1-4]: "; read -r C
 case "$C" in 2) THEME=ocean;; 3) THEME=sunset;; 4) THEME=matrix;; *) THEME=neon;; esac
 
-echo; echo "Prompt style (\$ চিহ্নের জায়গা) বেছে নাও:"
+echo; echo "Choose prompt style (the $ area):"
 echo " 1) classic  2) hacker   3) arrow    4) powerline"
 echo " 5) minimal  6) neon     7) matrix   8) royal"
 printf "Choice [1-8]: "; read -r C

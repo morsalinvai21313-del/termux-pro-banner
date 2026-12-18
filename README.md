@@ -1,10 +1,23 @@
+<div align="center">
+
 # ⚡ Termux Pro Banner v2
+
+### Your name in big animated gradient letters, every time you open Termux
+
+![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Windows%20%7C%20Linux-blue?style=for-the-badge)
+![Shell](https://img.shields.io/badge/shell-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
+![Root](https://img.shields.io/badge/root-not%20required-orange?style=for-the-badge)
+
+**8 Banner Styles · 8 Prompt Styles · 4 Color Themes · Setup Wizard**
+
+</div>
+
+---
 
 A beautiful, professional, animated startup banner for **Termux** and Linux terminals — your own name in big gradient letters, 8 banner styles, 8 prompt styles, 4 color themes, loading spinner and typewriter welcome.
 
-**বাংলা:** Termux খুললেই তোমার নিজের নাম বড় গ্রেডিয়েন্ট অক্ষরে অ্যানিমেশনসহ দেখাবে। আছে ৮টি ব্যানার স্টাইল, `$` চিহ্নের জায়গার জন্য ৮টি প্রম্পট স্টাইল, আর ৪টি কালার থিম। সেটআপের সময় নিজের পছন্দ বেছে নিলেই সেভ হয়ে যাবে। যে কেউ ফ্রিতে ব্যবহার করতে পারবে।
 
-## 📸 Screenshots / স্ক্রিনশট
 
 ### Block style (neon)
 ![Block style](screenshots/style-block.svg)
@@ -18,7 +31,6 @@ A beautiful, professional, animated startup banner for **Termux** and Linux term
 ### Cyber style
 ![Cyber style](screenshots/style-cyber.svg)
 
-### 8 Prompt styles / প্রম্পট স্টাইল
 ![Prompt styles](screenshots/prompt-styles.svg)
 
 ### Themes: neon · ocean · sunset · matrix
@@ -27,7 +39,6 @@ A beautiful, professional, animated startup banner for **Termux** and Linux term
 ![Sunset](screenshots/preview-sunset.svg)
 ![Matrix](screenshots/preview-matrix.svg)
 
-## ✨ Features / ফিচার
 
 - 👤 **Custom name** — your name in big ASCII letters (A–Z, 0–9)
 - 🎨 **8 banner styles:** `block` `outline` `digital` `hacker` `royal` `cyber` `minimal` `frame`
@@ -38,17 +49,28 @@ A beautiful, professional, animated startup banner for **Termux** and Linux term
 - 🖥️ Live info: user, host, date & time, style, theme, prompt
 - 🪶 Zero dependencies — pure Bash, works offline, no root needed
 
-## 🚀 Install / ইনস্টল (Termux)
+
+### 📱 Android (Termux) — one click
 
 ```bash
-pkg update && pkg install git -y
-git clone https://github.com/morsalinvai21313-del/termux-pro-banner.git
-cd termux-pro-banner
-bash install.sh
+pkg update && pkg install git -y && git clone https://github.com/morsalinvai21313-del/termux-pro-banner.git && cd termux-pro-banner && bash install.sh
+```
+
+### 🪟 Windows
+
+**WSL (recommended)** or **Git Bash**: open the terminal and run:
+
+```bash
+git clone https://github.com/morsalinvai21313-del/termux-pro-banner.git && cd termux-pro-banner && bash install.sh
+```
+
+### 🐧 Linux
+
+```bash
+git clone https://github.com/morsalinvai21313-del/termux-pro-banner.git && cd termux-pro-banner && bash install.sh
 ```
 
 The setup wizard will ask your name, banner style, theme and prompt style.
-সেটআপ উইজার্ড তোমার নাম, ব্যানার স্টাইল, থিম আর প্রম্পট স্টাইল জিজ্ঞেস করবে — নম্বর বেছে নিলেই হবে।
 
 Quick install without wizard:
 ```bash
@@ -58,7 +80,6 @@ bash install.sh KHAN neon royal neon
 
 Then restart Termux, or run: `source ~/.bashrc`
 
-## 🎛️ Usage / ব্যবহার
 
 ```bash
 bash banner.sh                                  # your saved setup
@@ -91,7 +112,6 @@ matrix     [khan@matrix ~]$
 royal      ♛ KHAN ~ ❯
 ```
 
-## 🗑️ Uninstall / মুছে ফেলা
 
 ```bash
 bash uninstall.sh
@@ -99,7 +119,6 @@ bash uninstall.sh
 
 ## 📁 Files
 
-| File | কাজ |
 |---|---|
 | `banner.sh` | Main animated banner (custom name + 8 styles) |
 | `prompt.sh` | 8 prompt styles for the `$` area |
@@ -121,3 +140,9 @@ bash uninstall.sh
 MIT — free for everyone to use, modify and share.
 
 Made with ❤️ by [morsalinvai21313-del](https://github.com/morsalinvai21313-del)
+
+<div align="center">
+
+**⭐ Star this repo if you like it!**
+
+</div>
