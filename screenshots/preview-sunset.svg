@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0%" stop-color="#660022"/><stop offset="20%" stop-color="#aa0033"/><stop offset="40%" stop-color="#dd3300"/><stop offset="60%" stop-color="#ff7700"/><stop offset="80%" stop-color="#ffbb00"/><stop offset="100%" stop-color="#ffee55"/></linearGradient></defs>
+<rect width="1000" height="560" rx="24" fill="#0a0e14"/>
+<circle cx="42" cy="36" r="9" fill="#ff5f57"/><circle cx="72" cy="36" r="9" fill="#febc2e"/><circle cx="102" cy="36" r="9" fill="#28c840"/>
+<text x="500" y="43" text-anchor="middle" font-family="monospace" font-size="17" fill="#8b949e">Termux — sunset theme</text>
+<g font-family="monospace" font-size="25" font-weight="bold"><text x="40" y="95" fill="url(#g)">████████╗███████╗██████╗ ███╗   ███╗██╗   ██╗██╗  ██╗</text>
+<text x="40" y="129" fill="url(#g)">╚══██╔══╝██╔════╝██╔══██╗████╗ ████║██║   ██║╚██╗██╔╝</text>
+<text x="40" y="163" fill="url(#g)">   ██║   █████╗  ██████╔╝██╔████╔██║██║   ██║ ╚███╔╝ </text>
+<text x="40" y="197" fill="url(#g)">   ██║   ██╔══╝  ██╔══██╗██║╚██╔╝██║██║   ██║ ██╔██╗ </text>
+<text x="40" y="231" fill="url(#g)">   ██║   ███████╗██║  ██║██║ ╚═╝ ██║╚██████╔╝██╔╝ ██╗</text>
+<text x="40" y="265" fill="url(#g)">   ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═╝</text>
+</g>
+<text x="40" y="330" font-family="monospace" font-size="21" fill="url(#g)">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+<text x="40" y="372" font-family="monospace" font-size="23" fill="#00ccff">⚡ TERMUX PRO</text>
+<text x="245" y="372" font-family="monospace" font-size="20" fill="#8b949e">| Professional Animated Banner</text>
+<text x="40" y="410" font-family="monospace" font-size="20" fill="#e6edf3">Welcome back, KHAN! Your terminal is ready.</text>
+<text x="40" y="455" font-family="monospace" font-size="19" fill="#7ee787">● User: khan   ● Host: localhost   ● Theme: sunset</text>
+<text x="40" y="510" font-family="monospace" font-size="20" font-style="italic" fill="#f2cc60">"Code. Learn. Build. Repeat."</text>
+</svg>
