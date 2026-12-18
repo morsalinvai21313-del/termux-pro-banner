@@ -18,6 +18,7 @@
 A beautiful, professional, animated startup banner for **Termux** and Linux terminals — your own name in big gradient letters, 8 banner styles, 8 prompt styles, 4 color themes, loading spinner and typewriter welcome.
 
 
+## 📸 Screenshots
 
 ### Block style (neon)
 ![Block style](screenshots/style-block.svg)
@@ -31,6 +32,7 @@ A beautiful, professional, animated startup banner for **Termux** and Linux term
 ### Cyber style
 ![Cyber style](screenshots/style-cyber.svg)
 
+### 8 Prompt styles
 ![Prompt styles](screenshots/prompt-styles.svg)
 
 ### Themes: neon · ocean · sunset · matrix
@@ -39,6 +41,8 @@ A beautiful, professional, animated startup banner for **Termux** and Linux term
 ![Sunset](screenshots/preview-sunset.svg)
 ![Matrix](screenshots/preview-matrix.svg)
 
+
+## ✨ Features
 
 - 👤 **Custom name** — your name in big ASCII letters (A–Z, 0–9)
 - 🎨 **8 banner styles:** `block` `outline` `digital` `hacker` `royal` `cyber` `minimal` `frame`
@@ -49,6 +53,8 @@ A beautiful, professional, animated startup banner for **Termux** and Linux term
 - 🖥️ Live info: user, host, date & time, style, theme, prompt
 - 🪶 Zero dependencies — pure Bash, works offline, no root needed
 
+
+## 🚀 One-Click Install
 
 ### 📱 Android (Termux) — one click
 
@@ -80,6 +86,8 @@ bash install.sh KHAN neon royal neon
 
 Then restart Termux, or run: `source ~/.bashrc`
 
+
+## 🎛️ Usage
 
 ```bash
 bash banner.sh                                  # your saved setup
@@ -113,12 +121,15 @@ royal      ♛ KHAN ~ ❯
 ```
 
 
+## 🗑️ Uninstall
+
 ```bash
 bash uninstall.sh
 ```
 
 ## 📁 Files
 
+| File | Description |
 |---|---|
 | `banner.sh` | Main animated banner (custom name + 8 styles) |
 | `prompt.sh` | 8 prompt styles for the `$` area |
